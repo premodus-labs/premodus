@@ -6,6 +6,7 @@ import { projects } from "@/lib/constants/projects";
 import { HomeHero } from "@/features/home/home-hero";
 import { FeaturedWork } from "@/features/home/featured-work";
 
+
 const services = [
   {
     label: "Software Development",
