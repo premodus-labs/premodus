@@ -10,14 +10,17 @@ const services = [
     description:
       "We design and build software: web applications, cross-platform mobile apps, and integrations that connect existing systems. Design and engineering happen in one team, from scoping through launch.",
     deliverables: [
-      "Scoping, requirements gathering, and process mapping",
-      "UI/UX design: wireframes, visual design, and a click-based prototype",
-      "Design system components, styles, and usage guidelines",
+      "Scoping and requirements gathering",
+      "UI/UX design: wireframes, visual design and a clickable prototype",
+      "Design system: components, styles and usage guidelines",
       "Web applications",
-      "Cross-platform mobile applications",
+      "Cross-platform mobile applications (Android and iOS from one codebase)",
       "Backend and API development",
-      "Third-party integrations",
-      "Maintenance and ongoing technical support",
+      "Third-party integrations (mobile money, payments, SMS, existing and legacy systems)",
+      "Data migration",
+      "Testing and security review",
+      "Deployment and launch",
+      "Maintenance and support for software we build",
     ],
   },
   {
@@ -26,33 +29,30 @@ const services = [
     description:
       "We assess and strengthen the security of an organization’s systems, applications, and practices. We find weak spots, explain them in plain terms, and guide the client through fixing them.",
     deliverables: [
-      "Security assessment: review of systems, infrastructure, and controls",
-      "Vulnerability assessment and penetration testing",
-      "Finding report: prioritized risks with clear remediation steps",
+      "Security assessment: systems, infrastructure and controls",
+      "Vulnerability assessment and penetration testing for web and mobile applications",
+      "Findings report: prioritised risks with remediation steps",
+      "Guided remediation: review of the client's fixes and retesting, with an updated report",
+      "Secure architecture and configuration review",
       "Security policy and process",
       "Incident response plan",
-      "Secure architecture review",
       "Team security training",
-      "Ongoing security monitoring",
     ],
   },
   {
     title: "Digital transformation",
     media: "/media/card-digital-transformation.mp4",
     description:
-      "We help organizations move their operations onto digital systems. We assess how work gets done today, advise on the tools and technology, and plan the change, so the tools we recommend fit the organization and part of its service.",
+      "We help organisations move their operations onto digital systems. We assess how work gets done today, advise on the tools and technology, and plan the change, so the tools we recommend fit the organisation.",
     deliverables: [
-      "Current-state assessment: existing processes, tools, and data points",
-      "Digital strategy: prioritization, roadmap, and costed options",
+      "Current-state assessment: existing processes, tools and data",
+      "Digital strategy: priorities, roadmap and costed options",
       "Process mapping and redesign",
       "Technology and vendor selection",
       "System architecture and integration design",
       "Implementation planning",
       "Change management plan and staff training",
-      "Post-implementation support",
-      "Legacy system integration",
-      "Data migration",
-      "Security hardening",
+      "Post-implementation review",
     ],
   },
 ] as const;
@@ -66,9 +66,7 @@ export function ServicesPage() {
           variant="h2"
           className="mx-auto w-full !text-inverse sm:text-display md:text-heading-1"
         >
-          Three Services, All Built With the Same Constraint in Mind: This
-          Has to Actually Work Here — Not in a Demo, Not in a Pitch Deck, in
-          the Environment We’re Actually Operating in.
+          Three Services, Built for the Conditions They'll Be Used In.
         </Text>
       </SectionTransition>
 

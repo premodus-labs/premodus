@@ -11,21 +11,21 @@ const services = [
     label: "Software Development",
     title: "Built to hold up under real use",
     description:
-      "We write the version that still works when the traffic spikes, the data’s messy, and someone’s using it on a bad connection — not the version that only works in the sales deck.",
+      "We build for heavy traffic, messy data and poor connections, and test for all three before launch.",
     video: "/media/card-software-development.mp4",
   },
   {
     label: "Cybersecurity",
-    title: "Threat models built for the environment we’re actually in",
+    title: "Threat models built for the environment, not the framework.",
     description:
-      "Malawi has particular threats, particular network patterns, and risks here don’t look like the risks in a generic framework.",
+      "Threats, network conditions and the software in use vary by environment, and generic frameworks do not account for that. Our assessments start from the client's own setup.",
     video: "/media/card-cybersecurity.mp4",
   },
   {
     label: "Digital Transformation",
-    title: "Change that fits how people actually work",
+    title: "Change that fits how people work.",
     description:
-      "We don’t turn digital transformation projects into a problem no one had. We start with how the institution actually runs today, and build toward something better.",
+      "We start with how the organisation runs today, then plan the technology around it.",
     video: "/media/card-digital-transformation.mp4",
   },
 ] as const;
